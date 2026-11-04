@@ -1,0 +1,16 @@
+Unity Phone — third-party runtime notices
+
+Original Unity Phone source: no project license has been assigned.
+
+AndroidX, Kotlin, Kotlin coroutines/serialization/AtomicFU, Okio, Guava ListenableFuture,
+JetBrains annotations and JSpecify components are used under Apache License 2.0.
+See runtime-licenses.csv for exact resolved coordinates and upstream license metadata,
+including inherited Maven POM licenses. APACHE-2.0.txt contains the license text.
+
+AndroidX DataStore's repackaged Protocol Buffers dependency is licensed under
+BSD-3-Clause. See Protobuf-BSD-3-Clause.txt for the copyright and license terms.
+
+System Android framework APIs are provided by the operating system. JDK, Android SDK,
+Gradle, compiler, Robolectric, JUnit and Compose test dependencies are development tools
+and are not bundled application runtime libraries. The Fossify reference repository is
+not part of this application's code, assets, dependency graph or distribution.

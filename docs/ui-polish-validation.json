@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2026-11-04T02:35:46.333862+00:00",
+  "androidPhoneVersion": "1.2.0",
+  "androidTests": 44,
+  "androidLintErrors": 0,
+  "nativeAndroidScreenshots": "reviewed: recents, contacts, keypad light/dark, active call and compact incoming/DTMF",
+  "linuxContactCard": "native UI passed: row activation, call/message/favorite actions and multi-number chooser",
+  "physicalInstall": "adb install -r; APK hash verified; application ID, data and default dialer retained",
+  "installedApkSha256": "b934e84dad56a08f028ee98b06d395ca23e17fd2f6b69fe2c7b1eb1b9d0b638c",
+  "linuxInstalledSourceSha256": "11ad9ab29e41131215721e497defd96feecae8498b054338d54e444bd358e1b0",
+  "phoneActivityLaunch": "passed; empty DIAL intent without placing a call",
+  "phoneVisibleForScreenshot": false,
+  "liveCallTest": "not performed for this UI change"
+}

@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-11-04T02:51:29.682745+00:00",
+  "version": "1.2.1",
+  "androidTests": 48,
+  "lintErrors": 0,
+  "nativeLinuxUI": "passed: card actions, multi-number chooser and unknown-writability phone editor",
+  "physicalContactCard": {
+    "status": "passed",
+    "via": "paired Unity transport and Android Binder",
+    "fieldsReturned": 8,
+    "accountsReturned": 3,
+    "unknownProviderWritability": true
+  },
+  "adaptiveLayout": "M35 384x832 dp and compact 360x640 dp UI checks passed; screenshots reviewed",
+  "phoneInstallation": "in-place APK hash verified; app ID, data and default Phone role retained",
+  "installedApkSha256": "2606ea2a8ae21a487ce0d4b359a76fa31ec68c760c5a677f13d10b2c68be4123",
+  "linuxInstalledSourceSha256": "afd7d8c578db65ebbe34c4ba12d80406f3cd8fb7fcd0e3f1e50ad50907c855b9",
+  "unityPairingPreserved": true
+}

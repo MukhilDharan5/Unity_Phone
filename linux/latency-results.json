@@ -1,0 +1,8 @@
+{
+  "transport": "loopback TLS + unityd + session D-Bus + production Phone Bridge",
+  "samples": 25,
+  "median_ms": 4.23,
+  "p95_ms": 4.33,
+  "max_ms": 43.55,
+  "physical_phone_latency": "not measured"
+}

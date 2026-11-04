@@ -1,0 +1,126 @@
+{
+  "generatedAt": "2026-11-04T02:49:07.608077+00:00",
+  "tests": 48,
+  "suites": [
+    {
+      "name": "org.unityconnect.phone.CallPolicyTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "org.unityconnect.phone.CompanionTrustTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "org.unityconnect.phone.InputRulesTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "org.unityconnect.phone.IpcBoundaryTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "org.unityconnect.phone.IpcCommandTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "org.unityconnect.phone.PhoneUiTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "org.unityconnect.phone.ProviderRepositoryTest",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "org.unityconnect.phone.TelecomLifecycleTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "org.unityconnect.phone.UnityPhoneClientTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "lint": {
+    "app": {
+      "errors": 0,
+      "warnings": 5,
+      "issues": [
+        {
+          "id": "AndroidGradlePluginVersion",
+          "severity": "Warning"
+        },
+        {
+          "id": "ConfigurationScreenWidthHeight",
+          "severity": "Warning"
+        },
+        {
+          "id": "ModifierParameter",
+          "severity": "Warning"
+        },
+        {
+          "id": "UseKtx",
+          "severity": "Warning"
+        },
+        {
+          "id": "UseKtx",
+          "severity": "Warning"
+        }
+      ]
+    },
+    "ipc": {
+      "errors": 0,
+      "warnings": 0,
+      "issues": []
+    }
+  },
+  "apkSignatureVerified": true,
+  "signerSha256": "a9e9a00dd9af56b78121ca5a83a03c3c0ea826b62d720253b52ed4c0eb191a02",
+  "zipAlignment16KiB": true,
+  "nativeAlignment16KiB": true,
+  "hardwareAcceptance": "pending",
+  "physicalProviderAndUIAcceptance": {
+    "generatedAt": "2026-11-04T02:51:29.682745+00:00",
+    "version": "1.2.1",
+    "androidTests": 48,
+    "lintErrors": 0,
+    "nativeLinuxUI": "passed: card actions, multi-number chooser and unknown-writability phone editor",
+    "physicalContactCard": {
+      "status": "passed",
+      "via": "paired Unity transport and Android Binder",
+      "fieldsReturned": 8,
+      "accountsReturned": 3,
+      "unknownProviderWritability": true
+    },
+    "adaptiveLayout": "M35 384x832 dp and compact 360x640 dp UI checks passed; screenshots reviewed",
+    "phoneInstallation": "in-place APK hash verified; app ID, data and default Phone role retained",
+    "installedApkSha256": "2606ea2a8ae21a487ce0d4b359a76fa31ec68c760c5a677f13d10b2c68be4123",
+    "linuxInstalledSourceSha256": "afd7d8c578db65ebbe34c4ba12d80406f3cd8fb7fcd0e3f1e50ad50907c855b9",
+    "unityPairingPreserved": true
+  }
+}

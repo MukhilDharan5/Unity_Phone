@@ -1,0 +1,28 @@
+{
+  "phone": "1.2.1",
+  "companion": "0.1.44",
+  "installation": "adb install -r; data retained",
+  "appUidsPreserved": true,
+  "defaultPhoneRolePreserved": true,
+  "unityPairingPreserved": true,
+  "installedApkSha256": {
+    "org.unityconnect.companion": "c41eb859872ed2d353a42262ac35fcac7099a2de3331512a9fac166c9b7431c7",
+    "org.unityconnect.phone": "2606ea2a8ae21a487ce0d4b359a76fa31ec68c760c5a677f13d10b2c68be4123"
+  },
+  "physicalMediaOutput": {
+    "query": "passed through Unity and Shizuku",
+    "routeCount": 1,
+    "available": true,
+    "explicitSelection": "confirmed current route without changing audio",
+    "alternateBluetoothOutput": "not physically retested; none currently connected"
+  },
+  "physicalCallSwitching": "not retested; no cellular call placed",
+  "uiUpdate": "1.2.1 Samsung provider fallback and adaptive full-window Android layout installed",
+  "physicalContactCard": {
+    "status": "passed",
+    "via": "paired Unity transport and Android Binder",
+    "fieldsReturned": 8,
+    "accountsReturned": 3,
+    "unknownProviderWritability": true
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "generatedAt": "2026-11-04T02:51:29.682745+00:00",
+  "linuxPhoneVersion": "1.2.1",
+  "androidPhoneVersion": "1.2.1",
+  "unityCompanionVersion": "0.1.44",
+  "androidPhoneTests": 48,
+  "androidCompanionTests": 170,
+  "rustTests": 55,
+  "clippy": "passed with warnings denied",
+  "nativePhoneUI": "passed; full card opens from contact row, call/message/favorite actions and multi-number chooser; existing mirror/call regressions passed",
+  "mainUnityUISmoke": "15 adaptive layouts passed; no calling UI",
+  "realTlsDbusPhoneClient": "passed",
+  "verifiedLauncherTests": 3,
+  "telephonyAndAudioIntegration": "passed",
+  "legacyHfpTransportIntegration": "passed",
+  "notificationExclusivity": "Phone notifications and actions excluded from Unity generic mirroring",
+  "localLatency": {
+    "transport": "loopback TLS + unityd + session D-Bus + production Phone Bridge",
+    "samples": 25,
+    "median_ms": 4.23,
+    "p95_ms": 4.33,
+    "max_ms": 43.55,
+    "physical_phone_latency": "not measured",
+    "measurementVersion": "Historical baseline: Phone 1.1.0 / Unity 0.1.43; physical latency remains unmeasured"
+  },
+  "fedoraInstall": {
+    "service": "active",
+    "pairingIdentityPreserved": true,
+    "clientGrants": {
+      "Unity Phone": true,
+      "Unity GTK": true
+    },
+    "installedFiles": {
+      "/home/mukhildharan/.local/share/unity-phone/unity_phone.py": "afd7d8c578db65ebbe34c4ba12d80406f3cd8fb7fcd0e3f1e50ad50907c855b9",
+      "/home/mukhildharan/.local/share/unity/unity.py": "cdaeda71b79b8f2d1e3cd65d4fdcd8511370852deec4a3e6aac1bdaa1a07eda2",
+      "/home/mukhildharan/.local/libexec/unity/unityd": "88c72f901bad1fdd461cc30c50418b3fdcf5727a24f205ea0027414714a60487",
+      "/home/mukhildharan/.local/libexec/unity/unityctl": "aa84366f683b004d1a7de28e058e806c598ad6ecc69bb03abef314aca4e62c09"
+    },
+    "desktopLauncher": "/home/mukhildharan/.local/share/applications/org.unityconnect.Unity.Phone.desktop",
+    "autostart": "/home/mukhildharan/.config/autostart/org.unityconnect.Unity.Phone.desktop",
+    "gnomeIcon": "color and symbolic icons installed; live GNOME icon theme resolution passed"
+  },
+  "physicalAndroidInstallation": "installed and APK hashes verified; data and role retained",
+  "physicalPhoneAndNetworkLatency": "not measured",
+  "uiRendererRetry": "First screenshot allocation timed out in Broadway; full repeated run passed",
+  "normalPhoneMediaOutput": "Android and GTK explicit-apply tests plus real TLS/D-Bus passed; physical phone query and confirmation of current output passed",
+  "audioChoiceRegressions": "external desktop profile changes preserved; phone endpoint or Bluetooth target changes yield loopbacks without mid-call profile restoration; explicit re-selection and call-end cleanup passed",
+  "uiPolishValidation": "../docs/ui-polish-validation.json",
+  "providerAndLayoutAcceptance": "../docs/provider-layout-validation.json"
+}

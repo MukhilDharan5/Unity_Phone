@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Unity Phone
+Comment=Your Android phone, connected through Unity
+Exec=unity-phone
+Icon=org.unityconnect.Unity.Phone
+Terminal=false
+Categories=GNOME;GTK;Network;Telephony;
+StartupNotify=true
+StartupWMClass=org.unityconnect.Unity.Phone
+Keywords=Calls;Contacts;Dialer;Unity;Phone;
+X-GNOME-UsesNotifications=true

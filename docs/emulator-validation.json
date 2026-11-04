@@ -1,0 +1,17 @@
+{
+  "executedAt": "2026-11-03T11:27:24.537630+00:00",
+  "api": "36",
+  "result": "passed",
+  "checks": [
+    "install",
+    "default dialer role",
+    "permissions",
+    "tel intent",
+    "incoming presentation",
+    "answer",
+    "active controls and notification",
+    "disconnect and remove",
+    "outgoing place/end"
+  ],
+  "limitations": "Simulated emulator calls; physical SIM, carrier, Samsung, Bluetooth and paired-computer acceptance remain pending."
+}

@@ -1,0 +1,16 @@
+{
+  "service": "active",
+  "pairingIdentityPreserved": true,
+  "clientGrants": {
+    "Unity Phone": true,
+    "Unity GTK": true
+  },
+  "installedFiles": {
+    "/home/mukhildharan/.local/share/unity-phone/unity_phone.py": "75e29668cd20d5fc353bcb19fc76beb86040b3b6a4789f341819945c03f218a3",
+    "/home/mukhildharan/.local/share/unity/unity.py": "ca274df298d8ac39f549e939342959428fae15c0fecc9902354c4235182451af",
+    "/home/mukhildharan/.local/libexec/unity/unityd": "c55dd3a42bd2edde455c27053e8ed03bf973145d96a96fa8e2590b37f141c8cc",
+    "/home/mukhildharan/.local/libexec/unity/unityctl": "aa84366f683b004d1a7de28e058e806c598ad6ecc69bb03abef314aca4e62c09"
+  },
+  "desktopLauncher": "/home/mukhildharan/.local/share/applications/org.unityconnect.Unity.Phone.desktop",
+  "autostart": "/home/mukhildharan/.config/autostart/org.unityconnect.Unity.Phone.desktop"
+}
