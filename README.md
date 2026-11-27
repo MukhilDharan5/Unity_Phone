@@ -1,5 +1,11 @@
 # Unity Phone
 
+<img src="docs/screenshots/keypad-light.png" alt="Unity Phone Android keypad" width="300"> <img src="docs/screenshots/contacts-light.png" alt="Unity Phone Android contacts" width="300">
+
+![Unity Phone Linux favorites](linux/screenshots/favorites.png)
+
+Android and Linux UI test captures use example contacts and phone numbers.
+
 Part of [Unity](https://github.com/MukhilDharan5/Unity). This is an independent repository. See [repository scope and dependencies](docs/repository.md) and the [Core / Basic / Advanced definitions](https://github.com/MukhilDharan5/Unity/blob/main/README.md#unity-core-basic-and-advanced). The current sources are combined builds; separate tier builds are not implemented.
 
 
@@ -58,7 +64,7 @@ gradlew.bat :app:assembleDebug :app:testDebugUnitTest :app:lintDebug :ipc:lintDe
 
 See the actual test results and device acceptance checklist in `docs/VALIDATION.md`. Real cellular calls, Samsung lock-screen behavior and paired-computer round trips require hardware validation.
 
-The Android build passed 43 JVM/Robolectric tests, lint with zero errors, signature/alignment verification, and Android 16 emulator installation/incoming/outgoing-call smoke checks. The machine-readable results and emulator screenshots are included in `docs`.
+The Android build passed 43 JVM/Robolectric tests, lint with zero errors, signature/alignment verification, and Android 16 emulator installation/incoming/outgoing-call smoke checks. Machine-readable results are included in `docs`.
 
 Refresh/check the adjacent Unity Android adapter on either platform:
 
