@@ -102,3 +102,7 @@ Linux contact rows open a full native contact card with Call, Message, Favorite 
 Samsung providers that reject `raw_contact_is_read_only` are queried again without that optional column. Contact cards remain readable. Missing writability is reported as unknown; direct edits, deletes and linking require confirmed writable sources. Android's account editor remains available through Edit on phone. Provider permission failures continue to propagate.
 
 Phone activities draw to the full window with system-bar insets reserved for controls. Dial keys and call buttons size themselves from the current content width and height, and the keypad spreads through the available vertical space. There is no fixed narrow keypad wrapper or height threshold that forces a normal phone into compact mode. End-call controls remain outside the scroll area on small displays.
+
+## Relationship to other Unity projects
+
+Unity Phone can run on Android without a computer. For the Linux client, [Unity Android](https://github.com/MukhilDharan5/Unity_Android) connects to its approved Phone service and relays calls and contacts through [Unity Linux](https://github.com/MukhilDharan5/Unity_Linux). [Unity Messages](https://github.com/MukhilDharan5/Unity_Messages) is a separate SMS app; contact and call actions can open the appropriate app. The [Unity hub](https://github.com/MukhilDharan5/Unity) describes the shared architecture.
